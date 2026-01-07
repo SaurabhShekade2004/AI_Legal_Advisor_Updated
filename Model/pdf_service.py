@@ -1,4 +1,4 @@
-# pdf_service.py
+
 import os, qrcode
 from fpdf import FPDF, XPos, YPos
 from datetime import datetime
